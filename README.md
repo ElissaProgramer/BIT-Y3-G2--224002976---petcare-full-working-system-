@@ -89,6 +89,9 @@ Forms use session CSRF tokens; pet and appointment writes validate ownership; da
 ## Test plan
 ### LOGIN VALIDATION 
 <img width="1894" height="923" alt="image" src="https://github.com/user-attachments/assets/dcc4ec0d-2cb6-4f00-9790-46a83f957dc5" />
+### REGISTER VALIDATION 
+<img width="1916" height="867" alt="image" src="https://github.com/user-attachments/assets/20d8b1c5-45ac-4aeb-a716-8819d326f613" />
+
 
 
 See [TEST_PLAN.md](TEST_PLAN.md) for executable manual scenarios and current test status. Scenarios are marked NOT TESTED until run against a configured database and web server.
