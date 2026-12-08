@@ -1,0 +1,14 @@
+[27-Nov-2026 12:15:58 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:15:58 Africa/Kigali] Owner login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:16:47 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:16:47 Africa/Kigali] Admin login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:17:21 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:17:21 Africa/Kigali] Admin login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:18:29 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:18:29 Africa/Kigali] Admin login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:19:32 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:19:32 Africa/Kigali] Owner login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:24:49 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:24:49 Africa/Kigali] Staff login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20
+[27-Nov-2026 12:24:53 Africa/Kigali] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:17
+[27-Nov-2026 12:24:53 Africa/Kigali] Staff login failed: Database connection is unavailable. in C:\xampp\htdocs\PetCare Version Development\petcare-v9\core\Database.php:20

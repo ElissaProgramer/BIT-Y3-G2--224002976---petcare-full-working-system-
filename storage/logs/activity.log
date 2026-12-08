@@ -1,0 +1,13 @@
+{"timestamp":"2026-11-26T12:02:09+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
+{"timestamp":"2026-11-26T12:32:53+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-26T12:34:01+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
+{"timestamp":"2026-11-27T12:41:33+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-27T12:56:22+02:00","user_id":null,"user_name":"Guest","role":"guest","action":"owner.created","detail":"Created owner account ganza22@mail.com","ip":"::1"}
+{"timestamp":"2026-11-27T15:13:10+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-27T15:13:52+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
+{"timestamp":"2026-11-29T00:13:23+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-29T00:22:36+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
+{"timestamp":"2026-11-29T00:33:44+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-29T00:35:30+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
+{"timestamp":"2026-11-30T23:15:08+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.login","detail":"Signed in","ip":"::1"}
+{"timestamp":"2026-11-30T23:16:15+02:00","user_id":2,"user_name":"Elissa Habimana","role":"admin","action":"session.logout","detail":"Signed out","ip":"::1"}
